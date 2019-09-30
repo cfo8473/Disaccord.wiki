@@ -34,7 +34,18 @@
 | created_at  	| datetime  	| not null,                      	|
 | updated_at  	| datetime  	| not null,                      	|
 
-## ```messages```
+## ```roles```
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| id          	| integer   	| not null, primary key          	|
+| title       	| string    	| not null,                      	|
+| permissions 	| integer   	| not null,                      	|
+| color       	| string    	| not null,                      	|
+| server_id   	| integer   	| not null, foreign key, indexed 	|
+| created_at  	| datetime  	| not null,                      	|
+| updated_at  	| datetime  	| not null,                      	|
+
+## ```direct messages```
 
 | column name 	| data type 	| details                        	|
 |-------------	|-----------	|--------------------------------	|
