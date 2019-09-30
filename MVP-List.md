@@ -22,4 +22,8 @@ Disaccord, a Discord clone, is a social media application that allows users to i
 
 ### 5. Direct Messaging via private servers
 * Users may engage another user via a private server
-* 
+
+### 6. Search servers
+* Users may search for other servers through a text search or a grid that includes both Server title and icon 
+
+### 7. Production README
