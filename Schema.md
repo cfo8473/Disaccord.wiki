@@ -23,4 +23,24 @@
 | created_at  	| datetime  	| not null,                      	|
 | updated_at  	| datetime  	| not null,                      	|
 
+## ```channels```
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| id          	| integer   	| not null, primary key          	|
+| title       	| string    	| not null,                      	|
+| topic       	| string    	| not null,                      	|
+| pins        	| string    	| not null, array: true          	|
+| server_id   	| integer   	| not null, foreign key, indexed 	|
+| created_at  	| datetime  	| not null,                      	|
+| updated_at  	| datetime  	| not null,                      	|
 
+## ```messages```
+
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| id          	| integer   	| not null, primary key          	|
+| body        	| string    	| not null,                      	|
+| author_id   	| integer   	| not null, foreign key, indexed 	|
+| server_id   	| integer   	| not null, foreign key, indexed 	|
+| created_at  	| datetime  	| not null,                      	|
+| updated_at  	| datetime  	| not null,                      	|
