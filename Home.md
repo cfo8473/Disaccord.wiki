@@ -1,1 +1,1 @@
-Welcome to the Dis-chord wiki!
+Welcome to the Disaccord Wiki!
