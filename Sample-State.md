@@ -1,14 +1,16 @@
-```
+```javascript
 {
   entities: {
     users: {
       1: {
         id: 1,
-        username: "Moo"
+        username: "Moo",
+        profile_picture: "images/users/1.png"
       },
       2: {
         id: 2,
-        username: "Woof"
+        username: "Woof",
+        profile_picture: "images/users/2.png"
       }
     servers: {
       1: {
@@ -19,9 +21,24 @@
       },
       2: {
         id: 2,
-        title: "Basketball",
+        title: "Games",
         admin_id: 2,
         icon_url: "images/servers/nba.png"
+      },
+    channels: {
+      1: {
+        id: 1,
+        title: "Main",
+        topic: "This is the main channel of the general server, please read the pinned rules!",
+        pins: ["Test rules"],
+        server_id: 1,
+      },
+      2: {
+        id: 2,
+        title: "Main",
+        topic: "This is the main channel of the game server, please read the pinned rules!",
+        pins: ["Game test rules"],
+        server_id: 2,
       }
 }
 
