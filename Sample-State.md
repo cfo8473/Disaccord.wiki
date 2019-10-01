@@ -11,7 +11,7 @@
         id: 2,
         username: "Woof",
         profile_picture: "images/users/2.png"
-      }
+      },
     servers: {
       1: {
         id: 1,
@@ -39,7 +39,10 @@
         topic: "This is the main channel of the game server, please read the pinned rules!",
         pins: ["Game test rules"],
         server_id: 2,
-      }
+      },
+    ui: {
+      loading: true/false
+    }
 }
 
 ```
