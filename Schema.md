@@ -11,7 +11,6 @@
 | session_token   | string        | not null, unique, indexed |
 | profile_picture | string        | not null,
 | email           | string        | not null, unique, indexed |
-| muted           | boolean       | not null,                 |
 
 * index on ```username, unique: true```
 * index on ```session_token, unique: true```
@@ -37,7 +36,6 @@
 | id          	| integer   	| not null, primary key          	|
 | title       	| string    	| not null,                      	|
 | topic       	| string    	| not null,                      	|
-| pins        	| string    	| not null, array: true          	|
 | server_id   	| integer   	| not null, foreign key, indexed 	|
 | created_at  	| datetime  	| not null,                      	|
 | updated_at  	| datetime  	| not null,                      	|
@@ -72,6 +70,7 @@
 | body        	| string    	| not null,                      	|
 | author_id   	| integer   	| not null, foreign key, indexed 	|
 | channel_id   	| integer   	| not null, foreign key, indexed 	|
+| pinned  	| boolean  	| not null,                      	|
 | created_at  	| datetime  	| not null,                      	|
 | updated_at  	| datetime  	| not null,                      	|
 
