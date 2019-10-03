@@ -5,12 +5,14 @@
       1: {
         id: 1,
         username: "Moo",
-        profile_picture: "images/users/1.png"
+        profile_picture: "images/users/1.png",
+        joinedServerIds: [1, 2],
       },
       2: {
         id: 2,
         username: "Woof",
-        profile_picture: "images/users/2.png"
+        profile_picture: "images/users/2.png",
+        joinedServerIds: [2],
       },
     servers: {
       1: {
