@@ -27,7 +27,8 @@ The following routes, defined in `App`, will render the main components
   * `ChannelForm`
 * `/servers/:id/:channelId/users/`
   * `UsersIndex`
-
+* `/servers/:id/:channelId/messages/`
+  * `MessagesIndex`
 
 
 
