@@ -19,12 +19,14 @@
         id: 1,
         title: "General",
         admin_id: 1,
+        joinedChannelIds: [1],
         icon_url: "images/servers/test.png"
       },
       2: {
         id: 2,
         title: "Games",
         admin_id: 2,
+        joinedChannelIds: [2],
         icon_url: "images/servers/nba.png"
       },
     channels: {
