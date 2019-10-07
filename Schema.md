@@ -60,14 +60,15 @@
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
 | user_id      	| integer 	| not null, foreign key, indexed        |
-| server_id   	| integer   	| not null, foreign key, indexed 	|
+| role_id   	| integer   	| not null, foreign key, indexed 	|
 | created_at  	| datetime  	| not null,                      	|
 | updated_at  	| datetime  	| not null,                      	|
 
 * ```user_id``` references ```servers```
-* ```server_id``` references ```servers```
-* index on ```server_id```
+* ```role_id``` references ```roles```
 * index on ```user_id```
+* index on ```role_id```
+
 
 
 ## ```messages```
