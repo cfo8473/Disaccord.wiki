@@ -54,7 +54,6 @@
 
 * ```server_id``` references ```servers```
 * index on ```server_id```
-* index on ```user_id```
 
 ## ```userRoles```
 | column name 	| data type 	| details                        	|
