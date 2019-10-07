@@ -34,15 +34,39 @@
         id: 1,
         title: "Main",
         topic: "This is the main channel of the general server, please read the pinned rules!",
-        pins: ["Test rules"],
+        messageIds: [1, 2],
+        pins: [1],
         server_id: 1,
       },
       2: {
         id: 2,
         title: "Main",
         topic: "This is the main channel of the game server, please read the pinned rules!",
-        pins: ["Game test rules"],
+        messageIds: [3],
+        pins: [],
         server_id: 2,
+      },
+    messages: {
+      1: {
+        id: 1,
+        body: "Moo jumps over the moon",
+        authorId: 1,
+        channelId: 1,
+        timePosted: 2019-10-9 4:28:44 UTC
+      },
+      2: {
+        id: 2,
+        body: "Moo slides under the moon",
+        authorId: 1,
+        channelId: 1,
+        timePosted: 2019-10-9 4:28:46 UTC
+      },
+      3: {
+        id: 3,
+        body: "Woof has low originality - no pin granted",
+        authorId: 2,
+        channelId: 2,
+        timePosted: 2019-10-9 4:29:11 UTC
       },
     ui: {
       loading: true/false
