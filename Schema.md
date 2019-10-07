@@ -78,11 +78,23 @@
 | created_at  	| datetime  	| not null,                      	|
 | updated_at  	| datetime  	| not null,                      	|
 
-* ```membership_id``` references ```server_id``` or ```channel_id```
+* ```membership_id``` references ```servers``` or ```channels```
 * index on ```user_id```
 * index on ```membership_id```
 
+## ```roleChannels```
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| id          	| integer   	| not null, primary key          	|
+| role_id      	| integer 	| not null, foreign key, indexed        |
+| channel_id    | integer   	| not null, foreign key, indexed	|
+| created_at  	| datetime  	| not null,                      	|
+| updated_at  	| datetime  	| not null,                      	|
 
+* ```role_id``` references ```roles```
+* ```channel_id``` references ```channels```
+* index on ```role_id```
+* index on ```channel_id```
 
 ## ```messages```
 
