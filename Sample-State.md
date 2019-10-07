@@ -46,7 +46,12 @@
       },
     ui: {
       loading: true/false
-    }
+    },
+    errors: {
+      login: ["Failure to log in (Invalid username/password combination)"],
+      messageForm: ["Enter a message containing 1 or more character(s)"]
+    },
+    session: { currentUserId: 1 }
 }
 
 ```
