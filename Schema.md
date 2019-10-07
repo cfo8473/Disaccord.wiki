@@ -65,10 +65,24 @@
 | created_at  	| datetime  	| not null,                      	|
 | updated_at  	| datetime  	| not null,                      	|
 
-* ```user_id``` references ```servers```
+* ```user_id``` references ```users```
 * ```role_id``` references ```roles```
 * index on ```user_id```
 * index on ```role_id```
+
+## ```memberships```
+| column name 	| data type 	| details                        	|
+|-------------	|-----------	|--------------------------------	|
+| id          	| integer   	| not null, primary key          	|
+| user_id      	| integer 	| not null, foreign key, indexed        |
+| membership_id | integer   	| not null, foreign key, indexed, polymorphic: true	|
+| created_at  	| datetime  	| not null,                      	|
+| updated_at  	| datetime  	| not null,                      	|
+
+* ```user_id``` references ```users```
+* ```server_id``` references ```servers```
+* index on ```user_id```
+* index on ```server_id```
 
 
 
