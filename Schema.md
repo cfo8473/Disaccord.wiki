@@ -79,8 +79,7 @@
 | created_at  	| datetime  	| not null,                      	|
 | updated_at  	| datetime  	| not null,                      	|
 
-* ```membership_type``` references ```servers``` or ```channels```
-* ```membership_id``` references ```servers``` or ```channels```
+* ```memberships``` is a polymorphic relationship allowing ```users``` to join both ```servers``` and ```channels```
 * index on ```user_id```
 * index on ```membership_id```
 
