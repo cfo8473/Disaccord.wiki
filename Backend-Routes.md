@@ -6,7 +6,7 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users/` - returns the user information of the specified server
+* `GET /api/users/:id` - returns the user information of the specified server
 * `POST /api/users` - signup path
 
 ### `session`
@@ -21,10 +21,10 @@
 * `DELETE /api/chirps/:id` - remove a server
 
 ### `channels`
-* `GET /api/servers/:id/:channelId` - returns channels of a specified server
-* `POST /api/servers/:id/` - creates a channel
-* `PATCH /api/servers/:id/:channelId` - edits a channel
-* `DELETE /api/servers/:id/:channelId` - remove a channel
+* `GET /api/servers/:server_id/channels` - returns channels of a specified server
+* `POST /api/servers/:server_id/channels/` - creates a channel
+* `PATCH /api/channels/:id` - edits a channel
+* `DELETE /api/channels/:id` - remove a channel
 
 ### `messages`
 * `GET /api/servers/:id/:channelId/messages/`- returns messages of a specified channel of a server
