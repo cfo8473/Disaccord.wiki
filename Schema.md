@@ -34,6 +34,7 @@
 | id          	| integer   	| not null, primary key          	|
 | title       	| string    	| not null,                      	|
 | topic       	| string    	| not null,                      	|
+| access_level 	| integer   	| not null,                      	|
 | server_id   	| integer   	| not null, foreign key, indexed 	|
 | created_at  	| datetime  	| not null,                      	|
 | updated_at  	| datetime  	| not null,                      	|
