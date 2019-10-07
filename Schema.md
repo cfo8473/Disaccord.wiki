@@ -22,7 +22,6 @@
 | id          	| integer   	| not null, primary key          	|
 | title       	| string    	| not null, unique, indexed      	|
 | admin_id    	| integer   	| not null, foreign key, indexed 	|
-| icon_url      | string        | not null,                             |
 | created_at  	| datetime  	| not null,                      	|
 | updated_at  	| datetime  	| not null,                      	|
 * ```admin_id``` references ```users```
