@@ -35,7 +35,7 @@
         title: "Main",
         topic: "This is the main channel of the general server, please read the pinned rules!",
         messageIds: [1, 2],
-        pins: [1],
+        pinIds: [1],
         server_id: 1,
       },
       2: {
@@ -43,7 +43,7 @@
         title: "Main",
         topic: "This is the main channel of the game server, please read the pinned rules!",
         messageIds: [3],
-        pins: [],
+        pinIds: [],
         server_id: 2,
       },
     messages: {
