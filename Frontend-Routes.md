@@ -18,18 +18,15 @@ The following routes, defined in `App`, will render the main components
     * `ServerIndexItem`
     * `ChannelIndex`
       * `ChannelIndexItem`
+    * `CreateChannelForm`
 * `/servers/new`
   * `ServerForm`
 * `/servers/:id/:channelId`
   * `ChannelIndex`
     * `ChannelIndexItem`
-* `/servers/:id/:channelId/new`
-  * `ChannelForm`
-* `/servers/:id/:channelId/users/`
+  * `ChannelShow`
+    * `CreateMessageForm`
   * `UsersIndex`
-* `/servers/:id/:channelId/messages/`
-  * `MessagesIndex`
-
 
 
 
