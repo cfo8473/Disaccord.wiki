@@ -79,10 +79,9 @@
 | created_at  	| datetime  	| not null,                      	|
 | updated_at  	| datetime  	| not null,                      	|
 
-* ```user_id``` references ```users```
-* ```server_id``` references ```servers```
+* ```membership_id``` references ```server_id``` or ```channel_id```
 * index on ```user_id```
-* index on ```server_id```
+* index on ```membership_id```
 
 
 
