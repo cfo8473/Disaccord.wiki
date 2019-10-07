@@ -9,7 +9,6 @@
 | username        | string        | not null, unique, indexed |
 | password_digest | string        | not null,                 |
 | session_token   | string        | not null, unique, indexed |
-| profile_picture | string        | not null,
 | email           | string        | not null, unique, indexed |
 
 * index on ```username, unique: true```
