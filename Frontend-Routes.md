@@ -15,12 +15,11 @@ The following routes, defined in `App`, will render the main components
   * `SessionForm`
 * `/servers/:id/`
   * `ServerIndex`
+    * `ServerForm`
     * `ServerIndexItem`
     * `ChannelIndex`
       * `ChannelIndexItem`
     * `CreateChannelForm`
-* `/servers/new`
-  * `ServerForm`
 * `/servers/:id/:channelId`
   * `ChannelIndex`
     * `ChannelIndexItem`
