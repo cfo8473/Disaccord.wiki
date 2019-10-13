@@ -76,7 +76,7 @@
 |-------------	|-----------	|--------------------------------	|
 | id          	| integer   	| not null, primary key          	|
 | user_id      	| integer 	| not null, foreign key, indexed        |
-| membership_type      	| string 	| not null, foreign key, indexed, polymorphic: true        |
+| membership_type      	| string 	| not null, foreign key, polymorphic: true        |
 | membership_id | integer   	| not null, foreign key, indexed, polymorphic: true	|
 | created_at  	| datetime  	| not null,                      	|
 | updated_at  	| datetime  	| not null,                      	|
